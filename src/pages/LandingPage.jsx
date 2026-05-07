@@ -1,9 +1,18 @@
+import BookGrid from '../components/books/BookGrid';
+import HeroSection from '../components/ui/HeroSection';
+import { books } from '../mocks/books';
+
 const LandingPage = () => {
+  const featuredBooks = books.filter((book) => book.featured);
+
   return (
-    <section>
-      <h1>Bienvenido a Relatos de Papel</h1>
-      <p>Explora nuestro catalogo y comienza tu experiencia de compra.</p>
-    </section>
+    <>
+      <HeroSection />
+      <section>
+        <h2>Libros destacados</h2>
+        <BookGrid books={featuredBooks} />
+      </section>
+    </>
   );
 };
 

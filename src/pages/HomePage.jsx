@@ -1,8 +1,11 @@
+import BookGrid from '../components/books/BookGrid';
+import { books } from '../mocks/books';
+
 const HomePage = () => {
   return (
     <section>
       <h1>Catalogo</h1>
-      <p>Vista base del catalogo de libros.</p>
+      <BookGrid books={books} />
     </section>
   );
 };
