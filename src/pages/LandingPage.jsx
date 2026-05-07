@@ -1,6 +1,6 @@
-import BookGrid from '../components/books/BookGrid';
-import HeroSection from '../components/ui/HeroSection';
-import { books } from '../mocks/books';
+import BookGrid from "../components/books/BookGrid";
+import HeroSection from "../components/ui/HeroSection";
+import { books } from "../mocks/books";
 
 const LandingPage = () => {
   const featuredBooks = books.filter((book) => book.featured);

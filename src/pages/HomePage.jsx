@@ -1,11 +1,11 @@
-import { useMemo, useState } from 'react';
-import BookGrid from '../components/books/BookGrid';
-import CartDrawer from '../components/cart/CartDrawer';
-import SearchBar from '../components/ui/SearchBar';
-import { books } from '../mocks/books';
+import { useMemo, useState } from "react";
+import BookGrid from "../components/books/BookGrid";
+import CartDrawer from "../components/cart/CartDrawer";
+import SearchBar from "../components/ui/SearchBar";
+import { books } from "../mocks/books";
 
 const HomePage = () => {
-  const [search, setSearch] = useState('');
+  const [search, setSearch] = useState("");
 
   const filteredBooks = useMemo(() => {
     const normalized = search.toLowerCase().trim();

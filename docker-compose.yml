@@ -1,0 +1,11 @@
+services:
+  relatos-front:
+    build: .
+    container_name: relatos-papel-front-university-v2
+    ports:
+      - "5173:5173"
+    volumes:
+      - .:/app
+      - /app/node_modules
+    environment:
+      - CHOKIDAR_USEPOLLING=true

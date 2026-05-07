@@ -1,12 +1,12 @@
-import { Navigate, Route, Routes } from 'react-router-dom';
-import ProtectedRoute from '../components/user/ProtectedRoute';
-import MainLayout from '../layouts/MainLayout';
-import BookPage from '../pages/BookPage';
-import CheckoutPage from '../pages/CheckoutPage';
-import HomePage from '../pages/HomePage';
-import LandingPage from '../pages/LandingPage';
-import LoginPage from '../pages/LoginPage';
-import ProfilePage from '../pages/ProfilePage';
+import { Navigate, Route, Routes } from "react-router-dom";
+import ProtectedRoute from "../components/user/ProtectedRoute";
+import MainLayout from "../layouts/MainLayout";
+import BookPage from "../pages/BookPage";
+import CheckoutPage from "../pages/CheckoutPage";
+import HomePage from "../pages/HomePage";
+import LandingPage from "../pages/LandingPage";
+import LoginPage from "../pages/LoginPage";
+import ProfilePage from "../pages/ProfilePage";
 
 const AppRouter = () => {
   return (
