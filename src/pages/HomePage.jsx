@@ -1,5 +1,6 @@
 import { useMemo, useState } from 'react';
 import BookGrid from '../components/books/BookGrid';
+import CartDrawer from '../components/cart/CartDrawer';
 import SearchBar from '../components/ui/SearchBar';
 import { books } from '../mocks/books';
 
@@ -22,7 +23,10 @@ const HomePage = () => {
     <section>
       <h1>Catalogo</h1>
       <SearchBar value={search} onChange={setSearch} />
-      <BookGrid books={filteredBooks} />
+      <div className="home-layout">
+        <BookGrid books={filteredBooks} />
+        <CartDrawer />
+      </div>
     </section>
   );
 };
