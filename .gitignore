@@ -8,3 +8,4 @@ dist
 *.fls
 *.fdb_latexmk
 *.synctex.gz
+.idea
