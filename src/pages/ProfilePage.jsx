@@ -1,6 +1,6 @@
 import OrderHistory from "../components/user/OrderHistory";
 import ProfileCard from "../components/user/ProfileCard";
-import useAuth from "../context/useAuth";
+import useAuth from "../hooks/useAuth.js";
 import { orders } from "../mocks/orders";
 
 const ProfilePage = () => {

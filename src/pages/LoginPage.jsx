@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
 import LoginForm from "../components/user/LoginForm";
-import useAuth from "../context/useAuth";
+import useAuth from "../hooks/useAuth.js";
 
 const LoginPage = () => {
   const [error, setError] = useState("");

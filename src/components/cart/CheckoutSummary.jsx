@@ -1,4 +1,4 @@
-import useCart from "../../context/useCart";
+import useCart from "../../hooks/useCart.js";
 
 const CheckoutSummary = ({ onConfirm }) => {
   const { cartItems, total } = useCart();

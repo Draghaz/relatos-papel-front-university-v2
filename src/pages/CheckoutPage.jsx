@@ -1,6 +1,6 @@
 import { useNavigate } from "react-router-dom";
 import CheckoutSummary from "../components/cart/CheckoutSummary";
-import useCart from "../context/useCart";
+import useCart from "../hooks/useCart.js";
 
 const CheckoutPage = () => {
   const navigate = useNavigate();
